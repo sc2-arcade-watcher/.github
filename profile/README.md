@@ -28,5 +28,5 @@ If you find it useful, consider donating:
 
 - 👉 Visit [**sc2arcade.com**](https://sc2arcade.com) to learn more.
 - 💬 Join our [**Discord server**](https://discord.gg/wMzr3RKhpQ) to stay up to date.
-- 🛠️ Submit [**bug reports and other problems**](https://github.com/sc2-arcade-watcher/issue-tracker/issues) with the website or its integrations (such as *Arcade Watcher*).
-- ✍️ Share and browse [**ideas for the project**](https://feedback.sc2arcade.com/) a place to share your voice!
+- ~~🛠️ Submit [**bug reports and other problems**](https://github.com/sc2-arcade-watcher/issue-tracker/issues) with the website or its integrations (such as *Arcade Watcher*).~~ (DISABLED - for now)
+- ~~✍️ Share and browse [**ideas for the project**](https://feedback.sc2arcade.com/) a place to share your voice!~~ (DISABLED - for now)
